@@ -1,0 +1,13 @@
+/* 1. Gap above "Support at every stage" */
+#services h2 {
+  padding-top: 1em;
+}
+
+/* 2 & 3. Uniform gap between every service card */
+#services .service-card {
+  margin: 0;
+}
+
+#services .service-card + .service-card {
+  margin-top: 1.5rem;
+}
